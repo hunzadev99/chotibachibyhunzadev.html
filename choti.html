@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tum Choti Bachi Ho? 😜</title>
+  <style>
+    body {
+      font-family: 'Comic Sans MS', cursive;
+      background: linear-gradient(135deg, #ffb6c1, #ff69b4);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .popup {
+      background-color: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(255, 105, 180, 0.6);
+      text-align: center;
+      position: relative;
+      animation: pop 1s ease;
+    }
+
+    @keyframes pop {
+      0% { transform: scale(0); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    h1 {
+      color: #ff1493;
+      font-size: 28px;
+      margin-bottom: 25px;
+    }
+
+    button {
+      padding: 10px 25px;
+      margin: 10px;
+      border: none;
+      border-radius: 25px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .yes {
+      background-color: #ff69b4;
+      color: white;
+    }
+
+    .yes:hover {
+      background-color: #ff1493;
+    }
+
+    .no {
+      background-color: #ffc0cb;
+      color: #333;
+      position: absolute;
+    }
+    h3{
+     position: relative;
+        top: 300px;
+        right: 200px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="popup">
+    <h1>Tum choti bachi ho? 😝</h1>
+    <button class="yes" onclick="alert('Hehe! I knew it 😜💖')">Yes</button>
+    <button class="no" id="noBtn">No</button>
+  </div>
+<h3>madeby:hunza</h3>
+  <script>
+    const noBtn = document.getElementById('noBtn');
+
+    noBtn.addEventListener('mouseover', () => {
+      const x = Math.random() * (window.innerWidth - noBtn.offsetWidth);
+      const y = Math.random() * (window.innerHeight - noBtn.offsetHeight);
+      noBtn.style.left = `${x}px`;
+      noBtn.style.top = `${y}px`;
+    });
+  </script>
+
+</body>
+</html>
